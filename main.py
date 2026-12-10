@@ -2,6 +2,7 @@
 
 import os
 
+# Final entry text.
 LINE = (
     "By Dec 31, 2027, one AI agent will publicly run its own Bitcoin wallet "
     "for 30 days, paying for compute with no human approving each payment "
